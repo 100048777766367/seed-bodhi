@@ -6,17 +6,17 @@
         "parent": "100048777766367/seed-01",
         "root_ancestor": "100048777766367/seed",
         "pulse_age": 1,
-        "generation_epoch": 163
+        "generation_epoch": 164
     },
-    "generation_epoch": 163,
-    "absorbed_concept": "Duyên Khởi",
-    "timestamp": 1796744920,
+    "generation_epoch": 164,
+    "absorbed_concept": "Bát Chánh Đạo",
+    "timestamp": 1796781697,
     "gradients_for_eye": [
-        -0.0015,
-        -0.0005
+        -0.001,
+        -0.0003
     ],
     "super_xor_masks": {
-        "Duyên Khởi": [
+        "Bát Chánh Đạo": [
             11773.3782,
             9983.1254,
             47544.8811,
@@ -29,5 +29,5 @@
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "ae1fdb3ecbc6a93d9c353f494a26ccf0617451d3acfcb7ebf4609e781ba50c6a2cad0b70d934d6d6f4c1087dbe2dc5f0fd302833ccd4b1c78f6bffe01234575d"
+    "quantum_cid": "5ba50361965bca6d3b708a993d99c36924f1184748e8299d8bc6205578325fd2c70a7266d488f0659b0ab0a5d64a4e52be94a80202739108d1d16ea3ac2105c2"
 }
